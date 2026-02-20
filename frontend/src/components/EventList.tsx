@@ -1,3 +1,4 @@
+import EventCard from "./EventCard";
 import { Event } from "../data/events";
 
 interface EventListProps {
@@ -12,7 +13,7 @@ export function EventList({ events }: EventListProps) {
   return (
     <div className="event-list">
       {events.map((event) => (
-        <h2>{event.title}</h2>
+        <EventCard key={event.id} event={event} />
       ))}
     </div>
   );
